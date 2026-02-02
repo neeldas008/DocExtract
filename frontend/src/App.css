@@ -11,9 +11,11 @@
   will-change: filter;
   transition: filter 300ms;
 }
+
 .logo:hover {
   filter: drop-shadow(0 0 2em #646cffaa);
 }
+
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
@@ -22,6 +24,7 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -35,6 +38,67 @@
 
 .card {
   padding: 2em;
+}
+
+.test-cases {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #333;
+  min-width: 1200px;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 0.85rem;
+  border: none;
+}
+
+th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+  position: sticky;
+  top: 0;
+}
+
+tr:hover {
+  background-color: #fcfcfc;
+}
+
+.brd-id {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  color: #2c3e50;
+  white-space: nowrap;
+}
+
+.steps-cell {
+  white-space: pre-line;
+  min-width: 300px;
+  line-height: 1.4;
+}
+
+details {
+  margin-top: 2rem;
+  text-align: left;
 }
 
 .read-the-docs {
